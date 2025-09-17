@@ -102,9 +102,9 @@ a:hover, a:focus,
 .comment-heading small,
 #about .media i,
 .latest-caption h4:hover
-{color:#e63946;}
+{color:#FCCB00;}
 
-.btn{border-color:#e63946;}
+.btn{border-color:#FCCB00;}
 
 /*________  gradient________  */
 
@@ -120,7 +120,7 @@ footer a,
 .post-info i,
 footer a:hover,
 .gallery-thumb i:hover
- {color:#1d3557;}
+ {color:#FCCB00;}
  
  .navbar-nav,
 .accordion-button:hover, 

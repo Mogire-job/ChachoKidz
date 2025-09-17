@@ -93,7 +93,7 @@ footer,
 .blog-tags a:hover,
 .fc .fc-button-primary:hover,
 .fc .fc-list-event-dot
-{background-color:#870b19;}
+{background-color:#0F9347;}
 
 a:hover, a:focus,
 .breadcrumb a:hover,
@@ -101,13 +101,13 @@ a:hover, a:focus,
 .comment-heading small,
 #about .media i,
 .latest-caption h4:hover
-{color:#870b19;}
+{color:#0F9347;}
 
-.btn{border-color:#870b19;}
+.btn{border-color:#0F9347;}
 
 /*________  gradient________  */
 
-.img-effect:hover {background: linear-gradient(-45deg, #870b19 0%,#ffaa02 100%);}
+.img-effect:hover {background: linear-gradient(-45deg, #0F9347 0%,#ffaa02 100%);}
 
 /*________  Green ________  */
 

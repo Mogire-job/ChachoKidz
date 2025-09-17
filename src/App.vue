@@ -9,7 +9,6 @@
     <ServicesSection />
     <CalloutSection />
     <AboutSection />
-    <CTASection />
     <ContactSection />
 
 
@@ -26,7 +25,6 @@ import CloudDivider from './components/CloudDivider.vue'
 import ServicesSection from './components/Sections/Services.vue'
 import CalloutSection from './components/Sections/Callout.vue'
 import AboutSection from './components/Sections/About.vue'
-import CTASection from './components/Sections/CTA.vue'
 import ContactSection from './components/Sections/Contact.vue'
 import FooterSection from './components/Footer/Footer.vue'
 
