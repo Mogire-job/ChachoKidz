@@ -1,5 +1,5 @@
 /*
-Template Name:  Alphabet
+Template Name:  Chacho Kidz
 Author: DreamHub
 */
 	

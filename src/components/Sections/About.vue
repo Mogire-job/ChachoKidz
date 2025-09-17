@@ -2,112 +2,143 @@
   <section id="about">
     <div class="container">
       <div class="col-lg-8 offset-lg-2">
-        <div class="section-heading"><h2>About us</h2></div>
+        <div class="section-heading"><h2>Partner with Chacho Kidz</h2></div>
       </div>
 
-
+      <!-- top row: carousel + copy -->
       <div class="row align-items-center">
         <div class="col-sm-12 col-lg-5">
           <div id="carousel-about" class="slider-1">
-            <div class="item"><img class="img-fluid" src="/img/about1.jpg" alt="" /></div>
-            <div class="item"><img class="img-fluid" src="/img/about2.jpg" alt="" /></div>
-            <div class="item"><img class="img-fluid" src="/img/about3.jpg" alt="" /></div>
+            <div class="item"><img class="img-fluid" src="/img/Chacho/partner.jpg" alt="" /></div>
           </div>
         </div>
+
         <div class="col-lg-7 col-sm-12">
-          <h3>Our Philosophy</h3>
-          <p>Ibu lum orci eget, viverra elit. Aliquam erat volut pat phas ellus ac Placerat a ultricies a, posuere lorem ipseut lincas psuiem t volut pat phas ellus ac sodales Lorem ipsum dolor sit amet, consectetur adipisicing elit uasi quidem minus id omnis a nibh fusce mollis.</p>
-          <p>Interdum donec eget metus auguen unc vel lorem ispuet Ibu lum orci eget, viverra elit liquam erat volut pat phas ellus ac sodales Lorem ipsum dolor sit amet, consectetur adipisicing elit uasi quidem minus id omnis.</p>
-          <p>dolupta orem retibusam qui commolu les felis tiam non metus ali quam eros Pellentesque turpis lectus, placerat a ultricies a, posuere a nibh. Fusce mollis imperdiet interdum.</p>
+          <h3>Let’s Create Magic for Kenya’s Families</h3>
+          <p>
+            We’re building Kenya’s biggest family festival and would love to collaborate with
+            forward-thinking brands who share our vision of love, unity, and joy. Join us in creating
+            something truly special for Kenyan families.
+          </p>
+          <p>
+            Partnership opportunities include brand activations, sponsored villages, product
+            showcases, and community engagement programmes. Together, we can make a lasting impact
+            on thousands of families whilst building meaningful connections with your target audience.
+          </p>
+          <p>
+            Our festival attracts diverse families from across Kenya, providing unparalleled exposure
+            for brands committed to family values and community building.
+          </p>
         </div>
       </div>
 
-
+      <!-- features grid (kept 2 rows x 3 columns) -->
       <div class="row features">
         <div class="row">
           <div class="col-md-4 media text-center p-5">
+            <i class="flaticon-two"></i>
+            <div class="feature-body">
+              <h5 class="feature-heading">25,000 Attendees</h5>
+              <p>Reach thousands of highly engaged families in a single, joyful day.</p>
+            </div>
+          </div>
+          <div class="col-md-4 media text-center p-5">
             <i class="flaticon-game"></i>
             <div class="feature-body">
-              <h5 class="feature-heading">infrastructure</h5>
-              <p>Lorem ipsum dolor sit amet, consectetur adipisicing elit. Illo itaque ipsum sit harum.</p>
+              <h5 class="feature-heading">Brand Integration</h5>
+              <p>Meaningful partnership touchpoints woven into the festival experience.</p>
             </div>
           </div>
           <div class="col-md-4 media text-center p-5">
             <i class="flaticon-fruit"></i>
             <div class="feature-body">
-              <h5 class="feature-heading">Certified Tutors</h5>
-              <p>Lorem ipsum dolor sit amet, consectetur adipisicing elit. Illo itaque ipsum sit harum.</p>
-            </div>
-          </div>
-          <div class="col-md-4 media text-center p-5">
-            <i class="flaticon-two"></i>
-            <div class="feature-body">
-              <h5 class="feature-heading">Small Class Size</h5>
-              <p>Lorem ipsum dolor sit amet, consectetur adipisicing elit. Illo itaque ipsum sit harum.</p>
+              <h5 class="feature-heading">Community Impact</h5>
+              <p>Make a difference whilst building long-term brand love and loyalty.</p>
             </div>
           </div>
         </div>
+
         <div class="row">
-          <div class="col-md-4 media text-center p-5">
-            <i class="flaticon-person-1"></i>
-            <div class="feature-body">
-              <h5 class="feature-heading">Infant Care</h5>
-              <p>Lorem ipsum dolor sit amet, consectetur adipisicing elit. Illo itaque ipsum sit harum.</p>
-            </div>
-          </div>
           <div class="col-md-4 media text-center p-5">
             <i class="flaticon-school"></i>
             <div class="feature-body">
-              <h5 class="feature-heading">Safety First</h5>
-              <p>Lorem ipsum dolor sit amet, consectetur adipisicing elit. Illo itaque ipsum sit harum.</p>
+              <h5 class="feature-heading">Sponsored Villages</h5>
+              <p>Own a themed zone (Art, Smart, Fun, or Mountain of Love) with branded experiences.</p>
+            </div>
+          </div>
+          <div class="col-md-4 media text-center p-5">
+            <i class="flaticon-person-1"></i>
+            <div class="feature-body">
+              <h5 class="feature-heading">Product Showcases</h5>
+              <p>Launch, demo, and sample family-friendly products to an eager audience.</p>
             </div>
           </div>
           <div class="col-md-4 media text-center p-5">
             <i class="flaticon-music"></i>
             <div class="feature-body">
-              <h5 class="feature-heading">Activities</h5>
-              <p>Lorem ipsum dolor sit amet, consectetur adipisicing elit. Illo itaque ipsum sit harum.</p>
+              <h5 class="feature-heading">Engagement Programmes</h5>
+              <p>Co-create workshops, challenges, and activities that spark real connections.</p>
             </div>
           </div>
         </div>
       </div>
 
-
+      <!-- CTA block (kept same structure with slider) -->
       <div class="col-lg-12 col-sm-12 paper_block mt-5">
-        <h3 class="text-center">What Parents Think</h3>
-        <div class="slider-2">
-          <blockquote>
-            <div class="col-md-4 col-lg-4 col-centered">
-              <img src="/img/testimonial1.jpg" alt="" class="img-fluid rounded-circle mb-5" />
+        <h3 class="text-center">Become a Partner</h3>
+
+        <div class="row g-4 align-items-stretch mt-3">
+          <!-- Tile 1 -->
+          <div class="col-md-6 col-lg-4">
+            <div class="partner-card h-100 text-center p-4">
+              <img src="/img/Chacho/Chacho7.webp" alt="Partnerships Team" class="img-fluid rounded-circle mb-4 partner-avatar">
+              <p class="mb-3">
+                Ready to activate your brand at Kenya’s biggest family festival?
+                Let’s design an experience families will remember forever.
+              </p>
+              <small class="text-muted d-block">
+                <i class="fa fa-user"></i> Partnerships Team
+              </small>
             </div>
-            <div class="col-md-10 offset-md-1 quote-test text-center">
-              <p>Suspendis Lotam tempore optio lorem ispuet doloremque laboriosam quas, quos eaque molestias odio aut eius animi Suspendisse a elementum anteu imperdiet et maecenas eu eros non nibh aliquet iaculis..</p>
-              <small><i class="fa fa-user"></i>Joanna Vilken, Lawyer</small>
+          </div>
+
+          <!-- Tile 2 -->
+          <div class="col-md-6 col-lg-4">
+            <div class="partner-card h-100 text-center p-4">
+              <img src="/img/Chacho/Chacho1.webp" alt="Brand Integration" class="img-fluid rounded-circle mb-4 partner-avatar">
+              <p class="mb-3">
+                From sponsored villages to hands-on activations and community programmes—
+                we’ll tailor a package that aligns with your goals.
+              </p>
+              <small class="text-muted d-block">
+                <i class="fa fa-user"></i> Brand Integration
+              </small>
             </div>
-          </blockquote>
-          <blockquote>
-            <div class="col-md-4 col-lg-4 col-centered">
-              <img src="/img/testimonial2.jpg" alt="" class="img-fluid rounded-circle mb-5" />
+          </div>
+
+          <!-- Tile 3 -->
+          <div class="col-md-6 col-lg-4">
+            <div class="partner-card h-100 text-center p-4">
+              <img src="/img/Chacho/Chacho2.webp" alt="Chacho Kidz Partnerships" class="img-fluid rounded-circle mb-4 partner-avatar">
+              <p class="mb-3">
+                Fill the form in <a href="#contact">Contact Us</a> to start the conversation,
+                or reach us via <a href="mailto:hello@chachokidz.com">hello@chachokidz.com</a>.
+              </p>
+              <small class="text-muted d-block">
+                <i class="fa fa-user"></i> Chacho Kidz Partnerships
+              </small>
             </div>
-            <div class="col-md-10 offset-md-1 quote-test text-center">
-              <p>Laudantium totam tempore optio lorem ispuet doloremque aut eius animi Suspendisse a elementum ante. Nunc aliquet tincidunt quam, non egestas arcu imperdiet et maecenas eu eros non nibh aliquet iaculis..</p>
-              <small><i class="fa fa-user"></i>John Cassady, Astronaut</small>
-            </div>
-          </blockquote>
-          <blockquote>
-            <div class="col-md-4 col-lg-4 col-centered">
-              <img src="/img/testimonial3.jpg" alt="" class="img-fluid rounded-circle mb-5" />
-            </div>
-            <div class="col-md-10 offset-md-1 quote-test text-center">
-              <p>Laboriosam quas, quos eaque lorem ispuet odio aut eius animi Suspendisse a elementum ante. Nunc aliquet tincidunt quam, non egestas arcu imperdiet et maecenas eu eros non nibh aliquet iaculis..</p>
-              <small><i class="fa fa-user"></i>Maria Silveira, Teacher</small>
-            </div>
-          </blockquote>
+          </div>
+        </div>
+
+        <!-- Optional CTA under the tiles -->
+        <div class="text-center mt-4">
+          <a href="#contact" class="btn">Become A Partner</a>
         </div>
       </div>
     </div>
   </section>
 </template>
-<script setup>
 
+<script setup>
 </script>

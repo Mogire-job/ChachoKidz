@@ -6,7 +6,7 @@
         <div class="col-lg-4 text-center">
           <h4>Information</h4>
           <div class="contact-info">
-            <p><i class="flaticon-back"></i><a href="mailto:daycare@site.com">daycare@site.com</a></p>
+            <p><i class="flaticon-back"></i><a href="mailto:hello@chachokidz.com">hello@chachokidz.com</a></p>
             <p><i class="fa fa-phone margin-icon"></i>Call us +1 456 7890</p>
           </div>
           <p>We are located at Imaginary Fun City, 304.</p>

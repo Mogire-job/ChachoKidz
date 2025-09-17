@@ -54,7 +54,7 @@ M95 100 Q 100 15 105 100 Z"/>
 
 
         <div class="col-lg-6 res-margin my-auto">
-          <a href="#page-top"><img src="/Logo.png" alt="" class="d-block mx-auto" /></a>
+          <a href="#page-top"><img src="/Chacho_Kids_Xperience_Main_Logo.png" alt="" class="d-block mx-auto" /></a>
           <div class="social-media text-center mt-3">
             <a href="#" title=""><i class="fa-brands fa-twitter"></i></a>
             <a href="#" title=""><i class="fa-brands fa-facebook-f"></i></a>

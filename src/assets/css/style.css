@@ -1,5 +1,5 @@
 /*
-Template Name: Alphabet
+Template Name: ChachoKidz
 Author: DreamHub
 Version: 2.1
 Last change: 06th June 2023
@@ -39,7 +39,7 @@ html{
 body{
      width: 100%;
 	 position: relative;
-     font-family: 'Lato',sans-serif;
+     font-family: 'Poppins',sans-serif;
      font-weight: 400;
      color:#696767;
 }
@@ -51,7 +51,7 @@ body{
  h1 {
      font-size: 58px;
      margin-bottom: 10px;
-     font-family: 'Alegreya sans',serif;
+     font-family: 'Poppins',serif;
      margin-top: 20px;
      line-height: 55px;
      font-weight: 800;
@@ -364,7 +364,7 @@ body{
  #callout .container{
      position:relative;
      overflow:hidden;
-     background-image: url(../img/kids.png);
+     background-image: url(../img/BookNow.jpg);
      background-position:bottom right;
      background-repeat:no-repeat;
 }

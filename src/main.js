@@ -1,10 +1,11 @@
 import { createApp } from 'vue'
 import App from './App.vue'
 
+import 'bootstrap/dist/css/bootstrap.min.css'
 import './assets/css/style.css'
-import './assets/css/bootstrap.css'
 import './assets/css/calendar.css'
 import './assets/css/plugins.css'
+import './assets/layerslider/css/layerslider.css'
 import './assets/styles/childhood.css'
 import './assets/styles/games.css'
 import './assets/styles/maincolors.css'
@@ -15,7 +16,7 @@ import './assets/styles/toddler.css'
 
 import './assets/js/jquery.min.js'
 
-import './assets/js/bootstrap.min.js'
+import 'bootstrap/dist/js/bootstrap.bundle.min.js'
 
 import './assets/layerslider/css/layerslider.css'
 import './assets/layerslider/js/greensock.js'

@@ -3,7 +3,7 @@
     <div class="container">
       <!-- Logo mobile-->
       <a class="navbar-brand-small page-scroll my-auto d-xl-none" href="#page-top">
-        <img src="/Logo.png" alt="" />
+        <img src="/Chacho_Kids_Xperience_Main_Logo.png" alt="" />
       </a>
 
       <div class="justify-content-lg-end">
@@ -30,7 +30,7 @@
           <!-- centered desktop logo -->
           <li class="nav-item d-none d-xl-block navbar-brand-centered">
             <a href="#page-top" @click.prevent="go('#page-top')">
-              <img src="/Logo.png" alt="" />
+              <img src="/Chacho_Kids_Xperience_Main_Logo.png" alt="" />
             </a>
           </li>
 
@@ -51,17 +51,13 @@ const items = [
   { label: 'Home', href: '#layerslider' },
   { label: 'Services', href: '#services' },
   { label: 'About', href: '#about' },
-  { label: 'Team', href: '#team' },
-  { label: 'Activities', href: '#activities' },
   // centered logo sits here
   { label: 'Gallery', href: '#gallery' },
-  { label: 'Blog', href: '#latestblog' },
-  { label: 'Prices', href: '#prices' },
   { label: 'Contact', href: '#contact' }
 ]
 
-const leftItems = items.slice(0, 5)
-const rightItems = items.slice(5)
+const leftItems = items.slice(0, 3)
+const rightItems = items.slice(3)
 
 function go(hash) {
   // smooth scroll
