@@ -49,15 +49,15 @@ import { onMounted } from 'vue'
 
 const items = [
   { label: 'Home', href: '#layerslider' },
-  { label: 'Services', href: '#services' },
-  { label: 'About', href: '#about' },
+  { label: 'Festival Like No Other', href: '#services' },
+  { label: 'Partner With Us', href: '#about' },
   // centered logo sits here
   { label: 'Gallery', href: '#gallery' },
   { label: 'Contact', href: '#contact' }
 ]
 
-const leftItems = items.slice(0, 3)
-const rightItems = items.slice(3)
+const leftItems = items.slice(0, 2)
+const rightItems = items.slice(2)
 
 function go(hash) {
   // smooth scroll
