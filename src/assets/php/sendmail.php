@@ -1,7 +1,7 @@
 <?php
 if($_POST)
 {
-	$to_email   	= "youremail@email.com"; //Recipient email, Replace with own email here
+	$to_email   	= "job.mogire6@waftpay.io"; // ✅ Recipient email unchanged
 	
 	//check if its an ajax request, exit if not
     if(!isset($_SERVER['HTTP_X_REQUESTED_WITH']) AND strtolower($_SERVER['HTTP_X_REQUESTED_WITH']) != 'xmlhttprequest') {
@@ -20,28 +20,28 @@ if($_POST)
 	$message		= filter_var($_POST["msg"], FILTER_SANITIZE_STRING);
 	
 	//additional php validation
-	if(strlen($user_name)<2){ // If length is less than 4 it will output JSON error.
+	if(strlen($user_name)<2){
 		$output = json_encode(array('type'=>'error', 'text' => '<p>Name is too short or empty!</p>'));
 		die($output);
 	}
-	if(!filter_var($user_email, FILTER_VALIDATE_EMAIL)){ //email validation
+	if(!filter_var($user_email, FILTER_VALIDATE_EMAIL)){
 		$output = json_encode(array('type'=>'error', 'text' => '<p>Please enter a valid email!</p>'));
 		die($output);
 	}
-	if(strlen($subject)<3){ //check emtpy subject
+	if(strlen($subject)<3){
 		$output = json_encode(array('type'=>'error', 'text' => '<p>Subject is required</p>'));
 		die($output);
 	}
-	if(strlen($message)<3){ //check emtpy message
+	if(strlen($message)<3){
 		$output = json_encode(array('type'=>'error', 'text' => '<p>Too short message! Please enter something.</p>'));
 		die($output);
 	}
 	
 	//email body
-	$message_body = $message."\r\n\r\n-".$user_name."\r\nsubject : ".$subject."\r\nEmail : ".$user_email;
+	$message_body = $message."\r\n\r\n-".$user_name."\r\nSubject : ".$subject."\r\nEmail : ".$user_email;
 	
-	//proceed with PHP email.
-	$headers = 'From: '.$user_name.'' . "\r\n" .
+	// ✅ Use sender email in From (instead of name) for better deliverability
+	$headers = 'From: '.$user_email.'' . "\r\n" .
 	'Reply-To: '.$user_email.'' . "\r\n" .
 	'X-Mailer: PHP/' . phpversion();
 	
@@ -49,12 +49,11 @@ if($_POST)
 	
 	if(!$send_mail)
 	{
-		//If mail couldn't be sent output error. Check your PHP email configuration (if it ever happens)
 		$output = json_encode(array('type'=>'error', 'text' => '<p>Could not send mail! Please check your PHP mail configuration.</p>'));
 		die($output);
 	}else{
 		$output = json_encode(array('type'=>'message', 'text' => '<div class="alert alert-success" role="alert">
-		Hi '.$user_name .', Thank you very much for your message,we will contact you soon.</div>'));
+		Hi '.$user_name .', Thank you very much for your message, we will contact you soon.</div>'));
 		die($output);
 	}
 }
