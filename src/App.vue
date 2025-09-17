@@ -38,11 +38,19 @@ onMounted(async () => {
   await nextTick()
   loading.value = false
 
-  try { await import('./assets/js/plugins.js') } catch (e) { console.warn('plugins.js failed', e) }
+  const hasJQ = !!window.jQuery || !!window.$
+
+  if (hasJQ) {
+    try { await import('./assets/js/plugins.js') } catch (e) { console.warn('plugins.js failed', e) }
+
+    try { await import('./assets/layerslider/js/greensock.js') } catch (e) { console.warn('greensock failed', e) }
+    try { await import('./assets/layerslider/js/layerslider.kreaturamedia.jquery.js') } catch (e) { console.warn('layerslider core failed', e) }
+    try { await import('./assets/layerslider/js/layerslider.transitions.js') } catch (e) { console.warn('layerslider transitions failed', e) }
+    try { await import('./assets/layerslider/js/layerslider.load.js') } catch (e) { console.warn('layerslider.load.js failed', e) }
+  }
+
   try { await import('./assets/js/isotope.js') } catch (e) { console.warn('isotope.js failed', e) }
   try { await import('./assets/js/contact.js') } catch (e) { console.warn('contact.js failed', e) }
-  try { await import('./assets/layerslider/js/layerslider.load.js') } catch (e) { console.warn('layerslider.load.js failed', e) }
-
   try { await import('./assets/js/main.js') } catch (e) { console.warn('main.js failed', e) }
 
   const $ = window.jQuery
@@ -51,7 +59,6 @@ onMounted(async () => {
       itemSelector: '#lightbox > [class*="col-"]',
       layoutMode: 'fitRows'
     })
-    // filter buttons
     $('#gallerytab a').on('click', function (e) {
       e.preventDefault()
       const filter = $(this).data('filter')
