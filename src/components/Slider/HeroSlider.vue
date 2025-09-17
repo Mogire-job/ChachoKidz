@@ -2,7 +2,12 @@
   <div id="layerslider" style="width:100%;height:600px;">
     <!-- Slide 1 -->
     <div class="ls-slide" data-ls="transition2d:104;duration: 6000;">
-      <img src="/img/Chacho/003.webp" class="ls-bg" alt="Slide background" />
+      <img src="/img/Chacho/003.webp"
+           class="ls-bg"
+           alt="Slide background"
+           loading="eager"
+           decoding="async"
+           fetchpriority="high" />
       <img src="/img/sun.png" style="top:70px;left:35%;" class="ls-l img-fluid parallax1 ls-hide-tablet ls-hide-phone" alt=""
            data-ls="delayin:1000;easingin:easeOutExpo;parallaxlevel:7">
       <div class="ls-l" style="top:200px;margin-left:4%;width:90%;"
@@ -22,7 +27,7 @@
 
     <!-- Slide 2 -->
     <div class="ls-slide" data-ls="transition2d:104;duration: 6000;">
-      <img src="/img/Chacho/07.webp" class="ls-bg" alt="Slide background" />
+      <img src="/img/Chacho/07.webp" class="ls-bg" alt="Slide background" loading="lazy" decoding="async" fetchpriority="low" />
       <img src="/img/bee.png" style="top:70px;" class="ls-l img-fluid parallax1 ls-hide-tablet ls-hide-phone" alt=""
            data-ls="delayin:1000;easingin:easeOutExpo;parallaxlevel:7">
       <div class="ls-l" style="top:200px;margin-left:4%;width:90%;"
@@ -41,7 +46,7 @@
 
     <!-- Slide 3 -->
     <div class="ls-slide" data-ls="transition2d:104;duration: 6000;">
-      <img src="/img/Chacho/004.webp" class="ls-bg" alt="Slide background" />
+      <img src="/img/Chacho/004.webp" class="ls-bg" alt="Slide background" loading="lazy" decoding="async" fetchpriority="low" />
       <img src="/img/sun.png" style="top:70px;" class="ls-l img-fluid parallax1 ls-hide-tablet ls-hide-phone" alt=""
            data-ls="delayin:1000;easingin:easeOutExpo;parallaxlevel:7">
       <div class="ls-l" style="top:200px;margin-left:4%;width:90%;"
@@ -60,7 +65,7 @@
 
     <!-- Slide 4 -->
     <div class="ls-slide" data-ls="transition2d:104;duration: 6000;">
-      <img src="/img/Chacho/04.webp" class="ls-bg" alt="Slide background" />
+      <img src="/img/Chacho/04.webp" class="ls-bg" alt="Slide background" loading="lazy" decoding="async" fetchpriority="low" />
       <img src="/img/bee.png" style="top:70px;" class="ls-l img-fluid parallax1 ls-hide-tablet ls-hide-phone" alt=""
            data-ls="delayin:1000;easingin:easeOutExpo;parallaxlevel:7">
       <div class="ls-l" style="top:200px;margin-left:4%;width:90%;"
