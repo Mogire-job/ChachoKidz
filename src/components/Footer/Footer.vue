@@ -30,32 +30,14 @@ M95 100 Q 100 15 105 100 Z"/>
   <footer>
     <div class="container">
       <div class="row">
-        <div class="col-lg-3 text-center res-margin my-auto">
-          <h6 class="text-light">Sign our Newsletter</h6>
-          <div id="mc_embed_signup">
-            <form action="//yourlist.us12.list-manage.com/subscribe/post?u=04e646927a196552aaee78a7b&amp;id=111" method="post" id="mc-embedded-subscribe-form" name="mc-embedded-subscribe-form" class="validate" target="_blank" novalidate>
-              <div id="mc_embed_signup_scroll">
-                <div class="mc-field-group">
-                  <input type="email" value="" name="EMAIL" placeholder="Email address" class="form-control required email" id="mce-EMAIL" />
-                </div>
-                <div id="mce-responses" class="clear foot">
-                  <div class="response mt-2" id="mce-error-response"></div>
-                  <div class="response alert alert-success mt-2" id="mce-success-response"></div>
-                </div>
-                <div class="optionalParent">
-                  <div class="clear foot">
-                    <input type="submit" class="btn btn-primary" value="Subscribe" name="subscribe" id="mc-embedded-subscribe" />
-                  </div>
-                </div>
-              </div>
-            </form>
-          </div>
+        <div class="col-lg-6 text-center res-margin my-auto">
+          <a href="#page-top"><img src="/Chacho_Kids_Xperience_Main_Logo.png" alt="" class="d-block mx-auto" /></a>
         </div>
 
 
         <div class="col-lg-6 res-margin my-auto">
-          <a href="#page-top"><img src="/Chacho_Kids_Xperience_Main_Logo.png" alt="" class="d-block mx-auto" /></a>
           <div class="social-media text-center mt-3">
+            <h6 class="text-light">Our SOcials</h6>
             <a href="#" title=""><i class="fa-brands fa-twitter"></i></a>
             <a href="#" title=""><i class="fa-brands fa-facebook-f"></i></a>
             <a href="#" title=""><i class="fa-brands fa-linkedin"></i></a>
@@ -63,22 +45,12 @@ M95 100 Q 100 15 105 100 Z"/>
             <a href="#" title=""><i class="fa-brands fa-instagram"></i></a>
           </div>
         </div>
-
-
-        <div class="col-lg-3 my-auto text-center">
-          <h6 class="text-light">Opening Hours:</h6>
-          <table class="table">
-            <tbody>
-            <tr class="text-light"><td>Monday to Friday</td><td>7 a.m. to 7 p.m.</td></tr>
-            <tr class="text-light"><td>Weekends / Holidays</td><td><span class="badge bg-danger m-0">Closed</span></td></tr>
-            </tbody>
-          </table>
-        </div>
       </div>
     </div>
     <hr />
-    <p class="credits">Designed by <a href="mailto:njoragicheru@gmail.com">DreamHub</a></p>
+    <p class="credits">© 2025 ChachoKidz – All rights reserved | Design by <a href="mailto:njoragicheru@gmail.com">DreamHub</a></p>
     <div class="page-scroll d-none d-lg-block"><a href="#page-top" class="back-to-top"><i class="fa fa-angle-up"></i></a></div>
   </footer>
 </template>
-<script setup></script>
+<script setup>
+</script>
