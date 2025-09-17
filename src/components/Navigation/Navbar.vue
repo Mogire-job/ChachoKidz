@@ -50,9 +50,8 @@ import { onMounted } from 'vue'
 const items = [
   { label: 'Home', href: '#layerslider' },
   { label: 'Festival Like No Other', href: '#services' },
-  { label: 'Partner With Us', href: '#about' },
   // centered logo sits here
-  { label: 'Gallery', href: '#gallery' },
+  { label: 'Partner With Us', href: '#about' },
   { label: 'Contact', href: '#contact' }
 ]
 
