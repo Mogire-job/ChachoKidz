@@ -9,9 +9,10 @@
       <div class="ls-l" style="top:200px;margin-left:4%;width:90%;"
            data-ls="offsetxin:0;durationin:2000;delayin:1500;easingin:easeOutExpo;rotatexin:-90;transformoriginin:50% top 0;offsetxout:-200;durationout:1000;parallaxlevel:2;">
         <div class="header-text col-lg-5 col-xl-5">
-          <h1>Welcome to Alphabet</h1>
-          <p class="subtitle">Alphabet is a Super Fun Daycare / Children HTML Theme including many Elements</p>
-          <div class="page-scroll"><a class="btn" href="#contact">Contact us</a></div>
+          <h1>Welcome to Chacho Kidz</h1>
+          <p class="subtitle"></p>
+          <div class="page-scroll">Date:8th November 2025
+            Venue: Ulinzi Sports Complex<a class="btn" href="#contact">Buy Tickets</a></div>
         </div>
       </div>
       <img src="/img/flower.png" class="ls-l img-fluid parallax2 ls-hide-tablet ls-hide-phone" alt=""
@@ -26,9 +27,9 @@
       <div class="ls-l" style="top:200px;margin-left:4%;width:90%;"
            data-ls="offsetxin:0;durationin:2000;delayin:1500;easingin:easeOutExpo;rotatexin:-90;transformoriginin:50% top 0;offsetxout:-200;durationout:1000;parallaxlevel:2;">
         <div class="header-text col-lg-5 col-xl-5">
-          <h1>Quality daycare</h1>
-          <p class="subtitle">Alphabet is a Super Fun Daycare / Children HTML Theme including many Elements</p>
-          <div class="page-scroll"><a class="btn" href="#contact">Contact us</a></div>
+          <h1>Festive Like No Other</h1>
+          <p class="subtitle">Chacho Kidz – Kenya’s Biggest Family Festival of Fun, Love, and Togetherness"</p>
+          <div class="page-scroll"><a class="btn" href="#contact">Buy Tickets</a></div>
         </div>
       </div>
       <img src="/img/star.png" class="ls-l img-fluid parallax2 ls-hide-tablet ls-hide-phone" alt=""
@@ -43,9 +44,9 @@
       <div class="ls-l" style="top:200px;margin-left:4%;width:90%;"
            data-ls="offsetxin:0;durationin:2000;delayin:1500;easingin:easeOutExpo;rotatexin:-90;transformoriginin:50% top 0;offsetxout:-200;durationout:1000;parallaxlevel:2;">
         <div class="header-text col-lg-5 col-xl-5">
-          <h1>Welcome to Alphabet</h1>
-          <p class="subtitle">Alphabet is a Super Fun Daycare / Children HTML Theme including many Elements</p>
-          <div class="page-scroll"><a class="btn" href="#contact">Contact us</a></div>
+          <h1>Welcome to Chacho Kidz Festive</h1>
+          <p class="subtitle">Chacho Kidz – Kenya’s Biggest Family Festival of Fun, Love, and Togetherness"</p>
+          <div class="page-scroll"><a class="btn" href="#contact">Buy Tickets</a></div>
         </div>
       </div>
       <img src="/img/flower.png" class="ls-l img-fluid parallax2 ls-hide-tablet ls-hide-phone" alt=""
@@ -60,9 +61,9 @@
       <div class="ls-l" style="top:200px;margin-left:4%;width:90%;"
            data-ls="offsetxin:0;durationin:2000;delayin:1500;easingin:easeOutExpo;rotatexin:-90;transformoriginin:50% top 0;offsetxout:-200;durationout:1000;parallaxlevel:2;">
         <div class="header-text col-lg-5 col-xl-5">
-          <h1>Quality daycare</h1>
-          <p class="subtitle">Alphabet is a Super Fun Daycare / Children HTML Theme including many Elements</p>
-          <div class="page-scroll"><a class="btn" href="#contact">Contact us</a></div>
+          <h1>Festive Like No Other</h1>
+          <p class="subtitle">Chacho Kidz – Kenya’s Biggest Family Festival of Fun, Love, and Togetherness</p>
+          <div class="page-scroll"><a class="btn" href="#contact">Buy Tickets</a></div>
         </div>
       </div>
       <img src="/img/star.png" class="ls-l img-fluid parallax2 ls-hide-tablet ls-hide-phone" alt=""
